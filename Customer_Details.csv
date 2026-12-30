@@ -1,0 +1,6 @@
+CustomerID,FirstName,LastName,Email,Company,City,Country
+1,Aarav,Sharma,aarav.sharma@example.com,"TechNova Solutions, Pvt Ltd",Bengaluru,India
+2,Priya,Patel,priya.patel@example.com,GreenLeaf Exports,Mumbai,India
+3,Liam,O'Connor,liam.oconnor@example.com,NorthStar Logistics,Dublin,Ireland
+4,Sofia,Martinez,sofia.m@example.com,"Solis & Co., Inc.",Madrid,Spain
+5,Kenji,Sato,kenji.sato@example.com,Kansai Robotics,Osaka,Japan
